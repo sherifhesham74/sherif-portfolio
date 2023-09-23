@@ -1,0 +1,29 @@
+/*
+    File: Header.jsx
+    Author: Ed Park
+    Copyright: 2023 - Ed Park https://edpark.space
+    Version: 1.0
+*/
+
+import PropTypes from 'prop-types';
+import { Link } from 'react-router-dom';
+import Navbar from './Navbar';
+
+// import HeaderLogo from './HeaderLogo';
+
+Header.propTypes = {
+    isDarkMode: PropTypes.bool.isRequired,
+    toggleDarkMode: PropTypes.func.isRequired,
+};
+
+export default function Header({ isDarkMode, toggleDarkMode }) {
+    return (
+        <header className="flex flex-row flex-wrap justify-between items-center  px-mobileBound ">
+            <Link to="/">
+            <img src="/assets/images/projects/sheka.png" width="120px"  alt="" className="rounded-fit" />
+                {/* <HeaderLogo isDarkMode={isDarkMode} /> */}
+            </Link>
+            <Navbar isDarkMode={isDarkMode} toggleDarkMode={toggleDarkMode} />
+        </header>
+    );
+}
