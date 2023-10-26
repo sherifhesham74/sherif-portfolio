@@ -101,7 +101,7 @@ export const projects = [
                     Icon: Icons.APIIcon,
                 },
             ],
-            url: 'https://dash-orange.onrender.com/',
+            url: 'https://dash-orangebay.onrender.com/',
             githubUrl: null,
         },
     },
