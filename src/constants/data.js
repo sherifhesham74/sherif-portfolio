@@ -105,35 +105,7 @@ export const projects = [
             githubUrl: null,
         },
     },
-    {
-        title: 'Kalaks Website',
-        src: '/assets/images/projects/kalaks.jpg',
-        altText: 'Screenshot of Blended Concoctions home page',
-        ariaLabel: "Opens modal window with more information about the Blended Concoctions web project",
-        details: {
-            description:"Kalaks is your destination for everything about cars. Our app is designed toprovide a comprehensive platform for car enthusiasts, drivers, and car shoppers to explore and discover all the information they need about cars,from browsing new and used cars, to finding nearby driving schools, maintenance centers, and cool car accessories",
-            technologies: [
-                {
-                    title: 'HTML',
-                    Icon: Icons.HtmlIcon,
-                },
-                {
-                    title: 'CSS',
-                    Icon: Icons.CSSIcon,
-                },
-                {
-                    title: 'JavaScript',
-                    Icon: Icons.JavascriptIcon,
-                },
-                {
-                    title: 'jQuery',
-                    Icon: Icons.JQueryIcon,
-                },
-            ],
-            url: "https://blended-concoctions.netlify.app/",
-            githubUrl: "https://github.com/edwardpark1/coffee-shop",
-        },
-    },
+ 
 ]
 
 export const testimonials = [
@@ -143,8 +115,8 @@ export const testimonials = [
         title: 'Executive Director of Three Seeds Organization',
         src: '/assets/images/testimonials/alicia.webp',
         altText: 'Profile of Alicia P.',
-    }
-]
+    },
+];
 
 export const socialMedias = [
     {
