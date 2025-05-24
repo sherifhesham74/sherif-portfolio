@@ -12,7 +12,6 @@ import Experience from "../components/Experience";
 import Education from "../components/Education";
 import {
     workExp,
-    extracurriculars,
 } from "../constants/data";
 
 export default function Resume() {
