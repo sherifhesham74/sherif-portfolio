@@ -410,6 +410,18 @@ export const dessertImages = [
         value: 'graduation certificate',
         label: 'graduation certificate',
     },
+    {
+        src: '/assets/images/desserts/linux.jpg',
+        altText: 'Advanced Linux 2 certificate',
+        value: 'Advanced Linux 2 certificate',
+        label: 'Advanced Linux 2 certificate',
+    },
+    {
+        src: '/assets/images/desserts/dg.jpg',
+        altText: 'Oracle Dataguard certificate',
+        value: 'Oracle Dataguard  certificate',
+        label: 'Oracle Dataguard  certificate',
+    },
   
 ];
 
