@@ -18,7 +18,7 @@ export default function Home() {
    return (
     <>
         <SplashSection
-            splashMessage={'Sherif Hesham – Oracle Database & Full-Stack Developer'}
+            splashMessage={'Sherif Hesham – Oracle Database Adminstrator'}
             isDarkMode={isDarkMode}
             isErrorMode={false}
         />
@@ -27,11 +27,8 @@ export default function Home() {
                 Bridging Performance with Seamless Digital Solutions
             </h1>
             <p className="text-justify">
-                Hi, I’m Sherif — a database administrator and full-stack developer with a passion
-                for creating resilient, high-performance systems and elegant web applications.
-                Whether architecting a backup strategy for an Oracle database or building a modern
-                React dashboard, I bring precision, clarity, and a user-first mindset to every
-                project. Let’s build solutions that not only work — but endure.
+                Hi, I’m Sherif — a database administrator.
+                Whether architecting a backup strategy for an Oracle database ,Let’s build solutions that not only work — but endure.
             </p>
         </section>
         <section className="w-[100%] flex flex-col flex-nowrap items-center justify-center gap-7 px-mobileBound sm:px-8 sm:gap-8 md:gap-9 lg:gap-10">
