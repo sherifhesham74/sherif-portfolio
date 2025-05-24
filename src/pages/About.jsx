@@ -18,7 +18,7 @@ export default function About() {
           alt="Profile of sherif hesham"
         />
         <p className="text-justify">
-          Hello! My name is Sherif, Enthusiastic and adaptable Junior Full-Stack Developer with a passion for creating efficient and user-friendly web
+          Hello! My name is Sherif, Enthusiastic and adaptable Junior Oracle-Database Administrator with a passion for creating efficient and user-friendly web
 applications. Proficient in both front-end and back-end development, I bring a strong foundation in programming,
 problem-solving, and a continuous thirst for learning and growth. Committed to delivering high-quality code and
 collaborating effectively in agile development environments.
