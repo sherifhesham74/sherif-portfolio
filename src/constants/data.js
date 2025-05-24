@@ -297,55 +297,131 @@ export const softSkills = [
 ];
 
 export const workExp = [
-    {
-        company: 'ITD',
-        location: 'cairo, Egypt',
-        positions: [
-            {
-                title: 'Freelancing Full-Stack Software Engineer',
-                startDate: "March ",
-                endDate: 'Septemper  2023',
-            },
-        ],
-        tasks: [
-            "Collaborate directly with clients to gather project requirements, provide regular updates, and deliver solutions that tailored to their specific needs",
-            "Conduct competitor analysis to identify clients' opportunities for differentiation and growth",
-            "Leverage strong problem-solving skills to troubleshoot and resolve technical challenges, resulting in seamless and functional websites",
-            "Demonstrate expertise in designing custom WordPress themes and plugins, enhancing website functionality and user interactivity",
-        ],
-    },
-    {
-        company: 'Stats Bomb',
-        location: 'Hybrid',
-        positions: [
-            {
-                title: 'Data Collector - Analysis',
-                startDate: new Date(2021, 10),
-                endDate: new Date(2022, 10),
-            },
-        ],
-        tasks: [
-            "Collecting Players Data From Matches they played ",
-            "Work with Team Live that Collect and analyze the data from live match ",
-        ],
-    },
-    {
-        company: 'Saudi Technology ',
-        location: 'Cairo, Egypt',
-        positions: [
-            {
-                title: 'Help Desk ',
-                startDate: new Date(2019, 7),
-                endDate: new Date(2019, 10),
-            },
-        ],
-        tasks: [
-            "Fix Computers , Network , Printers , Accounts ",
-         
-        ],
-    },
+  {
+    company: 'MUST University',
+    location: 'Cairo, Egypt',
+    positions: [
+      {
+        title: 'Oracle Database Administrator',
+        startDate: new Date(2024, 11), // December 2024
+        endDate: 'Present',
+      },
+    ],
+    tasks: [
+      'Responsible for DBA activities which increase the availability of Oracle databases, RAC, and Data Guard',
+      'Design and implement backup strategies using RMAN and expdp/impdp; author backup scripts and perform restores as needed',
+      'Participate in database/grid/RAC upgrades and patching processes',
+      'Coordinate with Oracle Support through SRs and apply required fixes',
+      'Use OEM (Oracle Enterprise Manager) to monitor databases and perform pro-active health checks',
+      'Administer Oracle engineered systems (SuperCluster, PCA, and Exadata)',
+      'Monitor ASM disk groups and perform ASM maintenance',
+      'Install, troubleshoot, and monitor Oracle WebLogic middleware',
+      'Support Ellucian Banner environments',
+    ],
+  },
+  {
+    company: 'MisrLifeInsurance',
+    location: 'Cairo, Egypt',
+    positions: [
+      {
+        title: 'Database Administrator',
+        startDate: new Date(2023, 9),  // October 2023
+        endDate: new Date(2024, 11),  // December 2024
+      },
+    ],
+    tasks: [
+      'Responsible for DBA activities which increase the availability of Oracle databases, RAC, and Data Guard',
+      'Design and implement backup strategies using RMAN and expdp/impdp; author backup scripts and perform restores as needed',
+      'Participate in database/grid/RAC upgrades and patching processes',
+      'Coordinate with Oracle Support through SRs and apply required fixes',
+      'Use OEM (Oracle Enterprise Manager) to monitor databases and perform pro-active health checks',
+      'Administer Oracle engineered systems (SuperCluster, PCA, and Exadata)',
+      'Monitor ASM disk groups and perform ASM maintenance',
+      'Install, troubleshoot, and monitor Oracle WebLogic middleware',
+    ],
+  },
+  {
+    company: 'ITD Company',
+    location: 'Cairo, Egypt',
+    positions: [
+      {
+        title: 'Front-End Developer',
+        startDate: new Date(2023, 2),  // March 2023
+        endDate: new Date(2023, 8),    // September 2023
+      },
+    ],
+    tasks: [
+      'Develop user interfaces using React',
+      'Create reusable, modular React components',
+      'Implement state management with Redux',
+      'Ensure responsive design across devices and screen sizes',
+      'Translate UI/UX designs into high-quality user experiences',
+      'Style applications with CSS, SCSS, or styled-components',
+      'Build and integrate interactive charts and data-visualization components',
+    ],
+  },
+  {
+    company: 'StatsBomb',
+    location: 'Hybrid',
+    positions: [
+      {
+        title: 'Data Collector – Team Live',
+        startDate: new Date(2021, 7),  // August 2021
+        endDate: new Date(2022, 9),    // October 2022
+      },
+    ],
+    tasks: [
+      'Collect player data from matches',
+      'Work with the live-data team to capture and analyze in-game events',
+    ],
+  },
+  {
+    company: 'Bigo Live',
+    location: 'Remote',
+    positions: [
+      {
+        title: 'Content Reviewer',
+        startDate: new Date(2020, 5),  // June 2020
+        endDate: new Date(2020, 7),    // August 2020
+      },
+    ],
+    tasks: [
+      'Review user-generated content for community standards and quality',
+    ],
+  },
+  {
+    company: 'Saudi Technology',
+    location: 'Cairo, Egypt',
+    positions: [
+      {
+        title: 'Help Desk',
+        startDate: new Date(2019, 7),  // August 2019
+        endDate: new Date(2019, 9),    // October 2019
+      },
+    ],
+    tasks: [
+      'Troubleshoot and repair computers, networks, and printers',
+      'Manage user accounts and permissions',
+    ],
+  },
 ];
 
+export const extracurriculars = [
+  {
+    company: 'CAF International Organization',
+    location: 'Cairo, Egypt',
+    positions: [
+      {
+        title: 'Event Organizer',
+        startDate: new Date(2019, 5),  // June 2019
+        endDate: new Date(2019, 6),    // July 2019
+      },
+    ],
+    tasks: [
+      'Organized the entry and seating of teams and fans during events',
+    ],
+  },
+];
 export const extracurriculars = [
     {
         company: 'CAF International Organization',
