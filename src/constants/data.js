@@ -406,55 +406,6 @@ export const workExp = [
   },
 ];
 
-export const extracurriculars = [
-  {
-    company: 'CAF International Organization',
-    location: 'Cairo, Egypt',
-    positions: [
-      {
-        title: 'Event Organizer',
-        startDate: new Date(2019, 5),  // June 2019
-        endDate: new Date(2019, 6),    // July 2019
-      },
-    ],
-    tasks: [
-      'Organized the entry and seating of teams and fans during events',
-    ],
-  },
-];
-export const extracurriculars = [
-    {
-        company: 'CAF International Organization',
-        location: 'Cairo',
-        positions: [
-            {
-                title: 'Cermonies Performer',
-                startDate: new Date(2019, 5),
-                endDate: new Date(2019, 6),
-            },
-           
-        ],
-        tasks: [
-            "Organizing the entry of teams and fans",
-      
-        ],
-    },
-    {
-        company: 'Minders',
-        location: 'Cairo',
-        positions: [
-            {
-                title: 'Digital Volunteer',
-                startDate: new Date(2020, 3),
-                endDate:  new Date(2020, 8),
-            },
-        ],
-        tasks: [
-            "Making photo designs, editing videos, and performing some acting roles",
-
-        ],
-    },
-];
 
 export const educations = [
     {
