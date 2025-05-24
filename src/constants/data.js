@@ -453,36 +453,46 @@ export const dessertImages = [
 ];
 
 export const generalServices = [
-    {
-        title: 'Consulting and Strategy',
-        description: "I work closely alongside you to understand your goals, target audience, and business objectives. Using this insight, I develop a strategic plan designed to seamlessly transform your goals into a captivating digital presence.",
-        Icon: Icons.HandshakeIcon,
-    },
-    {
-        title: 'Branding',
-        description: "Let's craft a distinctive visual identity that resonates with your brand. An identity that not only establishes a strong visual presence, but also forges a profound connection with your audience, fostering a sense of trust and authenticity.",
-        Icon: Icons.BrightIdeaIcon,
-    },
-    {
-        title: 'Competitor Analysis',
-        description: "Through my competitor analysis service, I delve deep into the strategies employed within your industry or niche. Armed with this insight, you gain a distinct advantage, positioning yourself uniquely from others.",
-        Icon: Icons.TargetIcon,
-    },
-    {
-        title: 'Front-End Development',
-        description: "Infusing artistry into functionality, my web design prowess creates visually stunning and intuitive interfaces that captivate your audience. Aesthetics and usability should go hand in hand.",
-        Icon: Icons.WebDesignIcon,
-    },
-    {
-        title: 'Back-End Development',
-        description: "Fueling your website's functionality behind the scenes, I create dynamic processes that bridge your business requirements and your website. Expect nothing less than efficient, user-friendly functionality that adds value to their experience.",
-        Icon: Icons.ServerIcon,
-    },
-    {
-        title: 'Responsive Design',
-        description: "Your website will be flawlessly showcased across all screens for optimal viewing experience. Responsive design ensures your online presence adapts seamlessly to devices of all sizes.",
-        Icon: Icons.DesktopMobileIcon,
-    },
+     {
+    title: 'Database Installation & Configuration',
+    description: 'Install and configure Oracle Database (12c/19c), ASM, Grid Infrastructure, and RAC nodes to meet your environment requirements.',
+  },
+  {
+    title: 'Backup & Recovery Strategy',
+    description: 'Design and implement RMAN‐based and Data Pump (expdp/impdp) backup strategies, author automated backup scripts, and perform efficient restores and point-in-time recoveries.',
+  },
+  {
+    title: 'High Availability & Disaster Recovery',
+    description: 'Configure and manage Data Guard, Active Data Guard, and Oracle RAC to ensure maximum uptime and rapid failover in critical environments.',
+  },
+  {
+    title: 'Performance Tuning & Optimization',
+    description: 'Analyze SQL execution plans, optimize instance parameters, and use AWR/ASH reports to boost database throughput and reduce response times.',
+  },
+  {
+    title: 'Patching & Upgrades',
+    description: 'Plan and apply Oracle Patch Set Updates (PSUs), Grid Infrastructure patches, and major upgrades while minimizing downtime.',
+  },
+  {
+    title: 'Monitoring & Proactive Maintenance',
+    description: 'Use OEM (Oracle Enterprise Manager) and custom scripts for continuous health checks, alert tuning, capacity planning, and proactive issue remediation.',
+  },
+  {
+    title: 'ASM & Storage Management',
+    description: 'Manage ASM disk groups, rebalance operations, and storage tiering to ensure optimal I/O performance and space utilization.',
+  },
+  {
+    title: 'Security & Compliance',
+    description: 'Implement database security best practices: user roles, privileges, encryption (TDE), audit policies, and regular security assessments.',
+  },
+  {
+    title: 'Oracle Engineered Systems',
+    description: 'Administer Exadata, SuperCluster, and Oracle Private Cloud Appliance environments, including cell server patching, smart scans, and storage management.',
+  },
+  {
+    title: 'Middleware & Application Support',
+    description: 'Install and troubleshoot Oracle WebLogic domains, JDBC data sources, and integrate with Ellucian Banner or other enterprise applications.',
+  },
 ];
 
 export const specialties = [
