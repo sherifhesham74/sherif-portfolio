@@ -486,36 +486,44 @@ export const generalServices = [
 ];
 
 export const specialties = [
-    {
-        title: 'Web Hosting and Deployment',
-        Icon: Icons.DatabaseIcon,
-    },
-    {
-        title: 'API Development and Integration',
-        Icon: Icons.APIIcon,
-    },
-    {
-        title: 'Custom Web Applications',
-        Icon: Icons.ProgrammingIcon,
-    },
-    {
-        title: 'Portfolio Websites',
-        Icon: Icons.PortfolioIcon,
-    },
-    {
-        title: 'CMS Development and Customization',
-        Icon: Icons.WebContentIcon,
-    },
-    {
-        title: 'Web Performance Optimization',
-        Icon: Icons.RocketIcon,
-    },
-    {
-        title: 'Website Maintenance',
-        Icon: Icons.ToolsIcon,
-    },
-    {
-        title: 'Website Migration',
-        Icon: Icons.LeftRightArrowsIcon,
-    },
+     {
+    title: 'Database Installation & Configuration',
+    description: 'Install and configure Oracle Database (12c/19c), ASM, Grid Infrastructure, and RAC nodes to meet your environment requirements.',
+  },
+  {
+    title: 'Backup & Recovery Strategy',
+    description: 'Design and implement RMAN‐based and Data Pump (expdp/impdp) backup strategies, author automated backup scripts, and perform efficient restores and point-in-time recoveries.',
+  },
+  {
+    title: 'High Availability & Disaster Recovery',
+    description: 'Configure and manage Data Guard, Active Data Guard, and Oracle RAC to ensure maximum uptime and rapid failover in critical environments.',
+  },
+  {
+    title: 'Performance Tuning & Optimization',
+    description: 'Analyze SQL execution plans, optimize instance parameters, and use AWR/ASH reports to boost database throughput and reduce response times.',
+  },
+  {
+    title: 'Patching & Upgrades',
+    description: 'Plan and apply Oracle Patch Set Updates (PSUs), Grid Infrastructure patches, and major upgrades while minimizing downtime.',
+  },
+  {
+    title: 'Monitoring & Proactive Maintenance',
+    description: 'Use OEM (Oracle Enterprise Manager) and custom scripts for continuous health checks, alert tuning, capacity planning, and proactive issue remediation.',
+  },
+  {
+    title: 'ASM & Storage Management',
+    description: 'Manage ASM disk groups, rebalance operations, and storage tiering to ensure optimal I/O performance and space utilization.',
+  },
+  {
+    title: 'Security & Compliance',
+    description: 'Implement database security best practices: user roles, privileges, encryption (TDE), audit policies, and regular security assessments.',
+  },
+  {
+    title: 'Oracle Engineered Systems',
+    description: 'Administer Exadata, SuperCluster, and Oracle Private Cloud Appliance environments, including cell server patching, smart scans, and storage management.',
+  },
+  {
+    title: 'Middleware & Application Support',
+    description: 'Install and troubleshoot Oracle WebLogic domains, JDBC data sources, and integrate with Ellucian Banner or other enterprise applications.',
+  },
 ];
