@@ -151,11 +151,11 @@ export const techSkills = [
         skills: [
             {
                 title: 'HTML',
-                Icon: Icons.HtmlIcon,
+             /*   Icon: Icons.HtmlIcon, */
             },
             {
                 title: 'CSS',
-                Icon: Icons.CSSIcon,
+            /*    Icon: Icons.CSSIcon, */
             },
             {
                 title: 'Tailwind CSS',
