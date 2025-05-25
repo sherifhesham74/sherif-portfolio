@@ -12,10 +12,10 @@ export const navMenu = [
         id: 'Home',
         href: '/',
     },
-    {
+   /* {
         id: 'Services',
         href: '/services',
-    },
+    }, */
     {
         id: 'About',
         href: '/about',
