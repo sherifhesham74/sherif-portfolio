@@ -23,7 +23,7 @@ export default function Resume() {
                 <a href="/assets/SHERIF-HESHAM-FAHMY-DBA_CV.pdf" target="_blank" rel="noopener noreferrer" className="glassy-icon px-6">View Resume (PDF)</a>
                 <div className="mt-mobileBound sm:mt-6 md:mt-7 lg:mt-8 w-[100%] glassy-screen flex flex-col flex-nowrap items-center justify-center gap-7 p-7 sm:p-8 sm:gap-8 md:p-9 md:gap-9 lg:p-10 lg:gap-10">
                     <span className="text-center font-bold text-4 sm:text-3 md:text-2 lg:text-1">Sherif Hesham</span>
-                    <span className="text-center font-bold text-6 sm:text-5 md:text-4 lg:text-3">Full-Stack Software Engineer</span>
+                    <span className="text-center font-bold text-6 sm:text-5 md:text-4 lg:text-3">Oracle Database Administrator</span>
                     <address className="italic flex flex-row flex-wrap gap-8 justify-center items-center">
                         <span>Cairo, Egypt</span>
                     </address>
