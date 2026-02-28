@@ -28,15 +28,20 @@ export default function Home() {
                 management.
             </h1>
             <p className="text-justify">
-                Hi, I’m Sherif — a database administrator.
-                Motivated and detail-oriented Junior Oracle Database Administrator with 3 years of experience in database
-                management, performance tuning,
-                and troubleshooting. Proficient in Oracle Database12c/19c,SQL. Demonstrated ability to manage database
+                Hi, I’m Sherif — a Database Administrator.
+                Motivated and detail-oriented Mid-Senior Oracle Database Administrator with 3 years of hands-on
+                experience in database management, performance tuning, and troubleshooting. Proficient in Oracle Database
+                12c/19c, SQL, and Oracle WebLogic middleware, with a strong ability to manage mission-critical database
                 environments, ensure data integrity, and optimize system performance.
-                Familiar with Oracle WebLogic middleware for installing, daily troubleshooting and monitoring .
-                create the backup scripts and so the needful restore in case of need.
-                Responsible for DBA activities which increase the availability of oracle databases, RAC and data guard.
-                Making the backup strategy desired for backing up the database using the RMAN or the impd/expd techniques .
+                Currently working at FAB Misr (via Raya Data Center), responsible for maintaining and supporting banking databases
+                and ensuring seamless integration between banking systems and Oracle databases. Experienced in AIX installation
+                with Oracle Database, as well as Oracle Grid Infrastructure (19c and 21c), RAC, and ASM installation and
+                configuration.
+                Hands-on experience in Database Wallet Security implementation for securing credentials and sensitive data, and
+                familiar with the basics of Oracle E-Business Suite (EBS) architecture and administration. Skilled in designing and
+                implementing backup and recovery strategies using RMAN and Data Pump (expdp/impdp), along with performing
+                database restores and recovery when required. Dedicated to enhancing database availability, reliability, and
+                performance through proactive monitoring, tuning, and automation.
 
             </p>
         </section>
