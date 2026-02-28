@@ -297,6 +297,24 @@ export const softSkills = [
 ];
 
 export const workExp = [
+    {
+    company: 'FAB Misr (via Raya Data Center)',
+    location: 'Cairo, Egypt',
+    positions: [
+      {
+        title: 'Oracle Database Administrator',
+        startDate: new Date(2025, 7), // January 2025 (عدل التاريخ حسب البداية الحقيقية)
+        endDate: 'Present',
+      },
+    ],
+    tasks: [
+      'Managing and supporting Oracle Database environments critical to banking operations',
+      'Work with integrations between banking systems and underlying Oracle databases',
+      'Install and configure Oracle Database on IBM AIX platforms',
+      'Implement and manage Oracle RAC, Grid Infrastructure, and ASM environments',
+      'Ensure high availability, performance, and data integrity across production systems',
+    ],
+  },
   {
     company: 'MUST University',
     location: 'Cairo, Egypt',
@@ -304,7 +322,7 @@ export const workExp = [
       {
         title: 'Oracle Database Administrator',
         startDate: new Date(2024, 11), // December 2024
-        endDate: 'Present',
+        endDate: new Date(2025, 7),
       },
     ],
     tasks: [
