@@ -24,12 +24,12 @@ export default function Home() {
         />
         <section className="w-[100%] flex flex-col flex-nowrap items-center justify-center gap-7 px-mobileBound sm:px-8 sm:gap-8 md:gap-9 lg:gap-10">
             <h1 className="text-center max-w-[22em]">
-                Motivated and detail-oriented Oracle Database Administrator with 2 years of experience in database
+                Motivated and detail-oriented Oracle Database Administrator with 3 years of experience in database
                 management.
             </h1>
             <p className="text-justify">
                 Hi, I’m Sherif — a database administrator.
-                Motivated and detail-oriented Junior Oracle Database Administrator with 2 years of experience in database
+                Motivated and detail-oriented Junior Oracle Database Administrator with 3 years of experience in database
                 management, performance tuning,
                 and troubleshooting. Proficient in Oracle Database12c/19c,SQL. Demonstrated ability to manage database
                 environments, ensure data integrity, and optimize system performance.
