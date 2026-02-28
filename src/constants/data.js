@@ -303,7 +303,7 @@ export const workExp = [
     positions: [
       {
         title: 'Oracle Database Administrator',
-        startDate: new Date(2025, 7), // January 2025 (عدل التاريخ حسب البداية الحقيقية)
+        startDate: new Date(2025, 6), // January 2025 (عدل التاريخ حسب البداية الحقيقية)
         endDate: 'Present',
       },
     ],
@@ -322,7 +322,7 @@ export const workExp = [
       {
         title: 'Oracle Database Administrator',
         startDate: new Date(2024, 11), // December 2024
-        endDate: new Date(2025, 7),
+        endDate: new Date(2025, 6),
       },
     ],
     tasks: [
