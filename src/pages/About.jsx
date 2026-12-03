@@ -18,16 +18,16 @@ return (
       alt="Profile of Sherif Hesham"
     />
     <p className="text-justify">
-      Hello! I'm Sherif, a dedicated and detail-oriented Oracle Database Administrator with hands-on experience in maintaining, tuning, and securing Oracle databases. I specialize in Oracle 12c/19c, RAC, Data Guard, RMAN, and performance optimization.
+      Hello! I'm Sherif, a Database Administrator with 3.5 years of hands-on experience maintaining, tuning, and securing Oracle databases, plus PostgreSQL, MySQL, and MongoDB. I specialize in Oracle 12c/19c, RAC, Data Guard, RMAN, and performance optimization.
     </p>
     <p className="text-justify">
-      I hold a Bachelor’s degree in Computers and Artificial Intelligence from Helwan University with a very good grade.
+      I hold a Bachelor’s degree in Computer Science and Artificial Intelligence from Helwan University (Information Systems major, Computer Science minor) with a Very Good grade.
     </p>
     <p className="text-justify">
-      I also completed an internship at ITI as a Front-End Developer and got two certificates from oracle ubiversity ( DATAGUARD-ADVANCED LINUX 2) improved my collaborative development and Adminstration skills.
+      I also completed the Front-End Cross Mobile Platform program at the Information Technology Institute (ITI), and earned Oracle certificates in Data Guard and Oracle Linux 8: System Administration II.
     </p>
     <p className="text-justify">
-      My journey into database administration is driven by a strong passion for data integrity, performance, and automation. I continuously work to expand my expertise in backup and recovery strategies, high availability setups, and database security.
+      My journey into database administration is driven by a strong passion for data integrity, performance, and availability. I continuously work to expand my expertise in backup and recovery strategies, high availability setups, and database security.
     </p>
     <p className="text-center">Here are my Certificates</p>
     <CubeCarousel name="desserts" carouselImages={dessertImages} />

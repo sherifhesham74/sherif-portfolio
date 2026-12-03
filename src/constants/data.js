@@ -30,8 +30,8 @@ export const projects = [
     {
         title: 'OrangeBay Website',
         src: '/assets/images/projects/orange.jpg',
-        altText: 'Screenshot of MindFit home page',
-        ariaLabel: "Opens modal window with more information about the MindFit Mental Health web project",
+        altText: 'Screenshot of the OrangeBay website home page',
+        ariaLabel: "Opens modal window with more information about the OrangeBay website project",
         details: {
             description: "Orange Bay is a stunning natural bay in the ecologically protected island of Giftun , The island is surrounded by unspoiled coral reefs, impressive marine life species, and white sandy beaches. The shallow crystal-clear turquoise sea stretches for almost one and a half KM and has a maximum depth of five M, making it an ideal spot to float away your worries " ,
             technologies: [
@@ -69,8 +69,8 @@ export const projects = [
     {
         title: 'Orangebay Dashboard',
         src: '/assets/images/projects/dashboard.jpg',
-        altText: 'Screenshot of ThreeSeeds home page',
-        ariaLabel: "Opens modal window with more information about the ThreeSeeds web project",
+        altText: 'Screenshot of the OrangeBay dashboard',
+        ariaLabel: "Opens modal window with more information about the OrangeBay dashboard project",
         details: {
             description: "Orange Bay is a stunning natural bay in the ecologically protected island of Giftun , The island is surrounded by unspoiled coral reefs, impressive marine life species, and white sandy beaches. The shallow crystal-clear turquoise sea stretches for almost one and a half KM and has a maximum depth of five M, making it an ideal spot to float away your worries " ,
             technologies: [
@@ -127,19 +127,19 @@ export const socialMedias = [
     },
     {
         href: 'https://www.linkedin.com/in/sherif-hesham-79b7a1213/',
-        ariaLabel: 'Goes to Sherif hesham &apos;s LinkedIn profile',
+        ariaLabel: "Goes to Sherif Hesham's LinkedIn profile",
         title: 'LinkedIn Profile',
         Icon: Icons.LinkedInIcon,
     },
     {
         href: 'https://github.com/sherifhesham74',
-        ariaLabel: 'Goes to Sherif hesham;s GitHub profile',
+        ariaLabel: "Goes to Sherif Hesham's GitHub profile",
         title: 'GitHub Profile',
         Icon: Icons.GitHubIcon,
     },
     {
         href: 'https://www.facebook.com/profile.php?id=100001121808434',
-        ariaLabel: 'Goes to Sherif Hesham&apos;s Facebook profile',
+        ariaLabel: "Goes to Sherif Hesham's Facebook profile",
         title: 'Facebook Profile',
         Icon: Icons.TwitterIcon,
     },
@@ -147,172 +147,110 @@ export const socialMedias = [
 
 export const techSkills = [
     {
-        category: 'Front-End Development',
+        category: 'Databases',
         skills: [
-            {
-                title: 'HTML',
-             /*   Icon: Icons.HtmlIcon, */
-            },
-            {
-                title: 'CSS',
-            /*    Icon: Icons.CSSIcon, */
-            },
-            {
-                title: 'Tailwind CSS',
-                Icon: Icons.TailwindCSSIcon,
-            },
-            {
-                title: 'JavaScript',
-                Icon: Icons.JavascriptIcon,
-            },
-            {
-                title: 'React',
-                Icon: Icons.ReactIcon,
-            },
-       
+            { title: 'Oracle 12c/19c/21c', Icon: Icons.DatabaseIcon },
+            { title: 'PostgreSQL', Icon: Icons.DatabaseIcon },
+            { title: 'MySQL', Icon: Icons.DatabaseIcon },
+            { title: 'MongoDB', Icon: Icons.MongoDBIcon },
         ],
     },
     {
-        category: 'Back-End Development',
+        category: 'Oracle Technologies',
         skills: [
-     
-            {
-                title: 'NodeJS',
-                Icon: Icons.NodeJSIcon,
-            },
-            {
-                title: 'ExpressJS',
-                Icon: Icons.ExpressJSIcon,
-            },
-            {
-                title: 'SQL Server',
-                Icon: Icons.SqlServerIcon,
-            },
-            {
-                title: 'MongoDB',
-                Icon: Icons.MongoDBIcon,
-            },
-            {
-                title: 'SSRS',
-                Icon: Icons.SsrsIcon,
-            },
+            { title: 'RAC', Icon: Icons.ServerIcon },
+            { title: 'Data Guard', Icon: Icons.ServerIcon },
+            { title: 'ASM', Icon: Icons.ServerIcon },
+            { title: 'RMAN', Icon: Icons.ToolsIcon },
+            { title: 'Data Pump', Icon: Icons.ToolsIcon },
+            { title: 'OEM', Icon: Icons.ToolsIcon },
+            { title: 'Grid Infrastructure', Icon: Icons.ServerIcon },
+            { title: 'WebLogic', Icon: Icons.ServerIcon },
+            { title: 'Exadata', Icon: Icons.ServerIcon },
+            { title: 'PCA', Icon: Icons.ServerIcon },
+            { title: 'SuperCluster', Icon: Icons.ServerIcon },
+            { title: 'Oracle Wallet', Icon: Icons.ToolsIcon },
         ],
     },
     {
-        category: 'Programming Languages',
+        category: 'Operating Systems',
         skills: [
-            {
-                title: 'C#',
-                Icon: Icons.CsharpIcon,
-            },
-            {
-                title: 'JavaScript',
-                Icon: Icons.JavascriptIcon,
-            },
-      
-        ],
-    },
-    
-    {
-        category: 'Build Tools, Frameworks, and Versioning',
-        skills: [
-           
-            {
-                title: 'Git',
-                Icon: Icons.GitIcon,
-            },
-            {
-                title: 'GitHub',
-                Icon: Icons.GitHubIcon,
-            },
+            { title: 'AIX', Icon: Icons.ServerIcon },
+            { title: 'Oracle Linux', Icon: Icons.ServerIcon },
         ],
     },
     {
-        category: 'Design and Prototyping',
+        category: 'Languages',
         skills: [
-            {
-                title: 'Responsive Design',
-                Icon: Icons.ResponsiveDesignIcon,
-            },
-            {
-                title: 'Pen and Paper',
-                Icon: Icons.SketchingIcon,
-            },
-            {
-                title: 'Figma',
-                Icon: Icons.FigmaIcon,
-            },
+            { title: 'SQL', Icon: Icons.DatabaseIcon },
+            { title: 'JavaScript', Icon: Icons.JavascriptIcon },
+            { title: 'C#', Icon: Icons.CsharpIcon },
         ],
     },
     {
-        category: 'Microsoft Products',
+        category: 'Tools',
         skills: [
-            {
-                title: 'Sharepoint',
-                Icon: Icons.SharepointIcon,
-            },
-            {
-                title: 'Excel',
-                Icon: Icons.ExcelIcon,
-            },
-            {
-                title: 'Access',
-                Icon: Icons.AccessIcon,
-            },
-        ],
-    },
-    {
-        category: 'Others',
-        skills: [
-            {
-                title: 'APIs',
-                Icon: Icons.APIIcon,
-            },
-            {
-                title: 'REST APIs',
-                Icon: Icons.RestAPIIcon,
-            },
-        
+            { title: 'Git', Icon: Icons.GitIcon },
+            { title: 'GitHub', Icon: Icons.GitHubIcon },
+            { title: 'Postman', Icon: Icons.APIIcon },
         ],
     },
 ];
 
 export const softSkills = [
     {
+        title: 'Communication',
+        Icon: Icons.PublicSpeakingIcon,
+    },
+    {
         title: 'Creativity',
         Icon: Icons.BrightIdeaIcon,
     },
     {
-        title: 'Teamwork',
-        Icon: Icons.TeamworkIcon,
-    },
-    {
-        title: 'Public Speaking',
-        Icon: Icons.PublicSpeakingIcon,
-    },
-    {
-        title: 'Time Management',
+        title: 'Organization',
         Icon: Icons.ScheduleIcon,
     },
 ];
 
 export const workExp = [
-    {
+  {
+    company: 'AMAN Holding',
+    location: 'Maadi, Cairo, Egypt',
+    positions: [
+      {
+        title: 'Database Administrator',
+        startDate: new Date(2026, 4),
+        endDate: 'Present',
+      },
+    ],
+    tasks: [
+      'Administer and support Oracle, PostgreSQL, MySQL, and MongoDB database environments',
+      'Perform daily monitoring, health checks, and performance analysis (CPU, memory, storage, sessions, locks)',
+      'Troubleshoot database, SQL, connectivity, and application-related issues',
+      'Manage database users, roles, privileges, and access controls',
+      'Perform database installation, configuration, patching, and upgrades',
+      'Support database migration, provisioning, and environment setup activities',
+      'Write and execute SQL queries and administrative scripts for troubleshooting and operational tasks',
+      'Apply security and operational best practices; work with infrastructure and application teams to ensure availability and reliability',
+      'Support application and development teams with database requirements and incidents',
+    ],
+  },
+  {
     company: 'FAB Misr (via Raya Data Center)',
     location: 'Cairo, Egypt',
     positions: [
       {
         title: 'Oracle Database Administrator',
-        startDate: new Date(2025, 6), // January 2025 (عدل التاريخ حسب البداية الحقيقية)
-        endDate: 'Present',
+        startDate: new Date(2025, 6),
+        endDate: new Date(2026, 4),
       },
     ],
     tasks: [
-      'Managing and supporting Oracle Database environments critical to banking operations',
-      'Work with integrations between banking systems and underlying Oracle databases',
-      'Install and configure Oracle Database on IBM AIX platforms',
-      'Implement and manage Oracle RAC, Grid Infrastructure, and ASM environments',
-      'Ensure high availability, performance, and data integrity across production systems',
+      'Managed and supported Oracle Database environments critical to banking operations',
+      'Worked with the integrations between banking systems and their underlying databases',
+      'Installed AIX and set up Oracle Database on AIX platforms',
+      'Installed and configured Oracle RAC, Grid Infrastructure, and ASM',
+      'Ensured high availability, performance, and data integrity across production systems',
     ],
   },
   {
@@ -321,41 +259,41 @@ export const workExp = [
     positions: [
       {
         title: 'Oracle Database Administrator',
-        startDate: new Date(2024, 11), // December 2024
+        startDate: new Date(2024, 11),
         endDate: new Date(2025, 6),
       },
     ],
     tasks: [
       'Responsible for DBA activities which increase the availability of Oracle databases, RAC, and Data Guard',
-      'Design and implement backup strategies using RMAN and expdp/impdp; author backup scripts and perform restores as needed',
-      'Participate in database/grid/RAC upgrades and patching processes',
-      'Coordinate with Oracle Support through SRs and apply required fixes',
-      'Use OEM (Oracle Enterprise Manager) to monitor databases and perform pro-active health checks',
-      'Administer Oracle engineered systems (SuperCluster, PCA, and Exadata)',
-      'Monitor ASM disk groups and perform ASM maintenance',
-      'Install, troubleshoot, and monitor Oracle WebLogic middleware',
-      'Support Ellucian Banner environments',
+      'Defined backup strategies using RMAN and Data Pump (expdp/impdp); write backup scripts and perform restores as needed',
+      'Took part in database, Grid, and RAC upgrades and patching',
+      'Handled Oracle Support SRs and apply the recommended actions',
+      'Used OEM (Oracle Enterprise Manager) for DBA tasks and proactive actions to maximize availability',
+      'Worked with Oracle engineered systems (SuperCluster, PCA, and Exadata)',
+      'Monitored ASM status and manage ASM disk groups',
+      'Installed, monitor, and troubleshoot Oracle WebLogic middleware',
+      'Familiar with Ellucian Banner',
     ],
   },
   {
-    company: 'MisrLifeInsurance',
+    company: 'Misr Life Insurance',
     location: 'Cairo, Egypt',
     positions: [
       {
         title: 'Database Administrator',
-        startDate: new Date(2023, 9),  // October 2023
-        endDate: new Date(2024, 11),  // December 2024
+        startDate: new Date(2023, 9),
+        endDate: new Date(2024, 11),
       },
     ],
     tasks: [
       'Responsible for DBA activities which increase the availability of Oracle databases, RAC, and Data Guard',
-      'Design and implement backup strategies using RMAN and expdp/impdp; author backup scripts and perform restores as needed',
-      'Participate in database/grid/RAC upgrades and patching processes',
-      'Coordinate with Oracle Support through SRs and apply required fixes',
-      'Use OEM (Oracle Enterprise Manager) to monitor databases and perform pro-active health checks',
-      'Administer Oracle engineered systems (SuperCluster, PCA, and Exadata)',
-      'Monitor ASM disk groups and perform ASM maintenance',
-      'Install, troubleshoot, and monitor Oracle WebLogic middleware',
+      'Defined backup strategies using RMAN and Data Pump (expdp/impdp); write backup scripts and perform restores as needed',
+      'Took part in database, Grid, and RAC upgrades and patching',
+      'Handled Oracle Support SRs and apply the recommended actions',
+      'Used OEM (Oracle Enterprise Manager) for DBA tasks and proactive actions to maximize availability',
+      'Worked with Oracle engineered systems (SuperCluster, PCA, and Exadata)',
+      'Monitored ASM status and manage ASM disk groups',
+      'Installed, monitor, and troubleshoot Oracle WebLogic middleware',
     ],
   },
   {
@@ -364,18 +302,17 @@ export const workExp = [
     positions: [
       {
         title: 'Front-End Developer',
-        startDate: new Date(2023, 2),  // March 2023
-        endDate: new Date(2023, 8),    // September 2023
+        startDate: new Date(2023, 2),
+        endDate: new Date(2023, 8),
       },
     ],
     tasks: [
-      'Develop user interfaces using React',
-      'Create reusable, modular React components',
-      'Implement state management with Redux',
-      'Ensure responsive design across devices and screen sizes',
-      'Translate UI/UX designs into high-quality user experiences',
-      'Style applications with CSS, SCSS, or styled-components',
-      'Build and integrate interactive charts and data-visualization components',
+      'Developed user interfaces with reusable, modular React components',
+      'Implemented state management with Redux',
+      'Built responsive layouts across devices and screen sizes',
+      'Implemented UI/UX designs following design standards',
+      'Styled applications with CSS, SCSS, and styled-components',
+      'Built a dashboard application',
     ],
   },
   {
@@ -384,13 +321,13 @@ export const workExp = [
     positions: [
       {
         title: 'Data Collector – Team Live',
-        startDate: new Date(2021, 7),  // August 2021
-        endDate: new Date(2022, 9),    // October 2022
+        startDate: new Date(2021, 7),
+        endDate: new Date(2022, 9),
       },
     ],
     tasks: [
-      'Collect player data from matches',
-      'Work with the live-data team to capture and analyze in-game events',
+      'Collected player data from matches',
+      'Worked with the live-data team to capture in-game events',
     ],
   },
   {
@@ -399,12 +336,12 @@ export const workExp = [
     positions: [
       {
         title: 'Content Reviewer',
-        startDate: new Date(2020, 5),  // June 2020
-        endDate: new Date(2020, 7),    // August 2020
+        startDate: new Date(2020, 5),
+        endDate: new Date(2020, 7),
       },
     ],
     tasks: [
-      'Review user-generated content for community standards and quality',
+      'Reviewed user-generated content for community standards and quality',
     ],
   },
   {
@@ -413,13 +350,27 @@ export const workExp = [
     positions: [
       {
         title: 'Help Desk',
-        startDate: new Date(2019, 7),  // August 2019
-        endDate: new Date(2019, 9),    // October 2019
+        startDate: new Date(2019, 7),
+        endDate: new Date(2019, 9),
       },
     ],
     tasks: [
-      'Troubleshoot and repair computers, networks, and printers',
-      'Manage user accounts and permissions',
+      'Troubleshot and repaired computers, networks, and printers',
+      'Managed user accounts and permissions',
+    ],
+  },
+  {
+    company: 'CAF',
+    location: 'Egypt',
+    positions: [
+      {
+        title: 'Event Organizer',
+        startDate: new Date(2019, 5),
+        endDate: new Date(2019, 6),
+      },
+    ],
+    tasks: [
+      'Supported event organization and coordination',
     ],
   },
 ];
@@ -427,17 +378,17 @@ export const workExp = [
 
 export const educations = [
     {
-        degree: 'Bachelor’s degree',
-        school: 'Computers and Artificial Intelligence from Helwan University',
+        degree: 'Bachelor’s degree – Very Good',
+        school: 'Faculty of Computer Science and Artificial Intelligence, Helwan University (Major: Information Systems, Minor: Computer Science)',
         startDate: new Date(2018, 8),
         endDate: new Date(2022, 5),
         location: 'Cairo, Egypt',
     },
     {
-        degree: 'Certificate from ITI',
-        school: 'Front End Cross mobile Platfotm',
+        degree: 'Information Technology Institute (ITI)',
+        school: 'Front-End Cross Mobile Platform',
         startDate: new Date(2022, 10),
-        endDate: new Date(2023, 4),
+        endDate: new Date(2023, 2),
         location: 'Cairo, Egypt',
     },
 ];
@@ -457,15 +408,15 @@ export const dessertImages = [
     },
     {
         src: '/assets/images/desserts/linux.jpg',
-        altText: 'Advanced Linux 2 certificate',
-        value: 'Advanced Linux 2 certificate',
-        label: 'Advanced Linux 2 certificate',
+        altText: 'Oracle Linux 8: System Administration II certificate',
+        value: 'Oracle Linux 8: System Administration II certificate',
+        label: 'Oracle Linux 8: System Administration II certificate',
     },
     {
         src: '/assets/images/desserts/dg.jpg',
         altText: 'Oracle Dataguard certificate',
-        value: 'Oracle Dataguard  certificate',
-        label: 'Oracle Dataguard  certificate',
+        value: 'Oracle Data Guard certificate',
+        label: 'Oracle Data Guard certificate',
     },
   
 ];
