@@ -7,7 +7,6 @@
 
 import { useOutletContext } from "react-router-dom";
 import Socials from "../components/Socials";
-import Projects from "../components/Projects";
 // import Testimonials from "../components/Testimonials";
 import SplashSection from "../components/SplashSection";
 // import ContactForm from "../components/ContactForm";
@@ -39,10 +38,6 @@ export default function Home() {
                 and use Oracle Enterprise Manager and Oracle Wallet to keep mission-critical environments available, secure,
                 and reliable, with a strong focus on data integrity.
             </p>
-        </section>
-        <section className="w-[100%] flex flex-col flex-nowrap items-center justify-center gap-7 px-mobileBound sm:px-8 sm:gap-8 md:gap-9 lg:gap-10">
-            <h2>My Projects</h2>
-            <Projects />
         </section>
         {/* 
         <section className="w-[100%] flex flex-col flex-nowrap items-center justify-center gap-7 px-mobileBound sm:px-8 sm:gap-8 md:gap-9 lg:gap-10">
